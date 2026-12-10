@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Predictive Maintenance and Failure Forecasting System
 
 > **Author:** Armeen Kafeel (Roll No: `2500320140032`) · **Program:** MCA 2nd Year (Data Analytics), ABES Engineering College  
@@ -67,3 +68,6 @@ streamlit run app.py
 2. Sign in at [share.streamlit.io](https://share.streamlit.io) with GitHub → **Create app**.
 3. Select repository, branch `main`, main file `app.py`, and desired URL (`2500320140032-predictive-maintenance`).
 4. Click **Deploy** and monitor build logs (`2–5` minutes).
+=======
+# Mini-project
+>>>>>>> 1ad6ea7d9461616f3aa0aab6657e75b1bc74c30b
