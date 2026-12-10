@@ -1,0 +1,23 @@
+# Python & Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS & Editor Artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Secrets (none used; safety guard)
+.env
+.streamlit/secrets.toml

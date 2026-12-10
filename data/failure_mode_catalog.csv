@@ -1,0 +1,9 @@
+failure_mode_id,failure_mode_name,applicable_machine_type,primary_sensor_driver,severity_level,std_repair_hours
+FM-01,Bearing Wear,CNC Spindle,Vibration,Critical,6.5
+FM-02,Thermal Overheating,Air Compressor,Temperature,Critical,5.0
+FM-03,Rotor Imbalance,Centrifugal Pump,Vibration,Major,4.5
+FM-04,Cooling Fan Fault,Air Compressor,Temperature,Major,3.5
+FM-05,Shaft Misalignment,Conveyor Motor,Vibration,Major,4.0
+FM-06,Lubrication Starvation,CNC Spindle,Both,Critical,5.5
+FM-07,Seal Degradation,Centrifugal Pump,Both,Major,4.0
+FM-08,Electrical Overload,Conveyor Motor,Temperature,Minor,2.5

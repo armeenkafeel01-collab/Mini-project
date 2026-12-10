@@ -1,0 +1,49 @@
+log_id,machine_id,failure_mode_id,maintenance_type,maintenance_start,maintenance_end,downtime_hours,action_taken,post_repair_verified
+MNT-0043,MCH-011,,Preventive,2026-10-05T06:00:00,2026-10-05T07:12:00,1.2,Scheduled preventive lubrication & sensor calibration at Shantivan bay (Tech S. Iyer).,1
+MNT-0031,MCH-008,,Preventive,2026-10-05T18:00:00,2026-10-05T20:22:48,2.38,Scheduled preventive lubrication & sensor calibration at Udaypuram bay (Tech N. Subramanian).,1
+MNT-0004,MCH-001,,Preventive,2026-10-05T21:00:00,2026-10-05T22:44:24,1.74,Scheduled preventive lubrication & sensor calibration at Nandapur bay (Tech K. Verma).,1
+MNT-0028,MCH-007,,Preventive,2026-10-05T23:00:00,2026-10-06T01:11:24,2.19,Scheduled preventive lubrication & sensor calibration at Vijayanagari bay (Tech K. Verma).,1
+MNT-0039,MCH-010,,Preventive,2026-10-06T04:00:00,2026-10-06T05:43:48,1.73,Scheduled preventive lubrication & sensor calibration at Kalyangadh bay (Tech N. Subramanian).,1
+MNT-0036,MCH-009,,Preventive,2026-10-06T09:00:00,2026-10-06T10:20:24,1.34,Scheduled preventive lubrication & sensor calibration at Meghnagar bay (Tech K. Verma).,1
+MNT-0008,MCH-002,,Preventive,2026-10-06T19:00:00,2026-10-06T20:40:48,1.68,Scheduled preventive lubrication & sensor calibration at Suryagarh bay (Tech R. Deshmukh).,1
+MNT-0016,MCH-004,,Preventive,2026-10-06T23:00:00,2026-10-07T00:24:36,1.41,Scheduled preventive lubrication & sensor calibration at Pratapwadi bay (Tech R. Deshmukh).,1
+MNT-0023,MCH-006,,Preventive,2026-10-07T02:00:00,2026-10-07T04:19:48,2.33,Scheduled preventive lubrication & sensor calibration at Ratnapura bay (Tech N. Subramanian).,1
+MNT-0011,MCH-003,,Preventive,2026-10-07T05:00:00,2026-10-07T06:21:36,1.36,Scheduled preventive lubrication & sensor calibration at Devgarh bay (Tech S. Iyer).,1
+MNT-0033,MCH-009,FM-02,Corrective,2026-10-08T21:15:00,2026-10-09T01:41:24,4.44,Resolved Thermal Overheating at Meghnagar unit; replaced/realigned assembly (Tech A. Kulkarni).,1
+MNT-0045,MCH-012,FM-05,Corrective,2026-10-09T03:15:00,2026-10-09T08:54:36,5.66,Resolved Shaft Misalignment at Kaveripattam unit; replaced/realigned assembly (Tech R. Deshmukh).,1
+MNT-0005,MCH-002,FM-01,Corrective,2026-10-09T07:15:00,2026-10-09T13:31:48,6.28,Resolved Bearing Wear at Suryagarh unit; replaced/realigned assembly (Tech V. Joshi).,1
+MNT-0025,MCH-007,FM-04,Corrective,2026-10-09T19:15:00,2026-10-09T23:02:24,3.79,Resolved Cooling Fan Fault at Vijayanagari unit; replaced/realigned assembly (Tech N. Subramanian).,1
+MNT-0017,MCH-005,FM-03,Corrective,2026-10-09T20:15:00,2026-10-10T01:44:24,5.49,Resolved Rotor Imbalance at Chandanpur unit; replaced/realigned assembly (Tech M. Chatterjee).,1
+MNT-0013,MCH-004,FM-07,Corrective,2026-10-10T01:15:00,2026-10-10T05:31:12,4.27,Resolved Seal Degradation at Pratapwadi unit; replaced/realigned assembly (Tech R. Deshmukh).,1
+MNT-0021,MCH-006,FM-07,Corrective,2026-10-10T07:15:00,2026-10-10T12:13:48,4.98,Resolved Seal Degradation at Ratnapura unit; replaced/realigned assembly (Tech P. Nair).,1
+MNT-0037,MCH-010,FM-05,Corrective,2026-10-10T09:15:00,2026-10-10T13:12:00,3.95,Resolved Shaft Misalignment at Kalyangadh unit; replaced/realigned assembly (Tech V. Joshi).,1
+MNT-0009,MCH-003,FM-06,Corrective,2026-10-10T22:15:00,2026-10-11T02:57:36,4.71,Resolved Lubrication Starvation at Devgarh unit; replaced/realigned assembly (Tech S. Iyer).,1
+MNT-0001,MCH-001,FM-06,Corrective,2026-10-11T04:15:00,2026-10-11T09:40:48,5.43,Resolved Lubrication Starvation at Nandapur unit; replaced/realigned assembly (Tech A. Kulkarni).,1
+MNT-0029,MCH-008,FM-04,Corrective,2026-10-11T20:15:00,2026-10-12T01:00:36,4.76,Resolved Cooling Fan Fault at Udaypuram unit; replaced/realigned assembly (Tech K. Verma).,1
+MNT-0041,MCH-011,FM-05,Corrective,2026-10-11T23:15:00,2026-10-12T04:36:00,5.35,Resolved Shaft Misalignment at Shantivan unit; replaced/realigned assembly (Tech S. Iyer).,1
+MNT-0048,MCH-012,,Preventive,2026-10-13T20:00:00,2026-10-13T22:06:36,2.11,Scheduled preventive lubrication & sensor calibration at Kaveripattam bay (Tech R. Deshmukh).,1
+MNT-0019,MCH-005,,Preventive,2026-10-14T13:00:00,2026-10-14T15:25:48,2.43,Scheduled preventive lubrication & sensor calibration at Chandanpur bay (Tech S. Iyer).,1
+MNT-0024,MCH-006,,Preventive,2026-10-28T16:00:00,2026-10-28T18:02:24,2.04,Scheduled preventive lubrication & sensor calibration at Ratnapura bay (Tech A. Kulkarni).,1
+MNT-0020,MCH-005,,Preventive,2026-10-29T04:00:00,2026-10-29T05:15:36,1.26,Scheduled preventive lubrication & sensor calibration at Chandanpur bay (Tech M. Chatterjee).,1
+MNT-0044,MCH-011,,Preventive,2026-10-29T14:00:00,2026-10-29T15:20:24,1.34,Scheduled preventive lubrication & sensor calibration at Shantivan bay (Tech M. Chatterjee).,1
+MNT-0032,MCH-008,,Preventive,2026-10-29T17:00:00,2026-10-29T18:31:12,1.52,Scheduled preventive lubrication & sensor calibration at Udaypuram bay (Tech A. Kulkarni).,1
+MNT-0012,MCH-003,,Preventive,2026-10-30T00:00:00,2026-10-30T02:01:48,2.03,Scheduled preventive lubrication & sensor calibration at Devgarh bay (Tech M. Chatterjee).,1
+MNT-0040,MCH-010,,Preventive,2026-10-30T10:00:00,2026-10-30T11:16:48,1.28,Scheduled preventive lubrication & sensor calibration at Kalyangadh bay (Tech A. Kulkarni).,1
+MNT-0034,MCH-009,FM-02,Corrective,2026-11-02T13:15:00,2026-11-02T18:37:48,5.38,Resolved Thermal Overheating at Meghnagar unit; replaced/realigned assembly (Tech P. Nair).,1
+MNT-0046,MCH-012,FM-05,Corrective,2026-11-02T17:15:00,2026-11-02T20:37:12,3.37,Resolved Shaft Misalignment at Kaveripattam unit; replaced/realigned assembly (Tech A. Kulkarni).,1
+MNT-0006,MCH-002,FM-06,Corrective,2026-11-03T04:15:00,2026-11-03T10:48:36,6.56,Resolved Lubrication Starvation at Suryagarh unit; replaced/realigned assembly (Tech N. Subramanian).,1
+MNT-0002,MCH-001,FM-01,Corrective,2026-11-03T13:15:00,2026-11-03T19:28:48,6.23,Resolved Bearing Wear at Nandapur unit; replaced/realigned assembly (Tech P. Nair).,1
+MNT-0014,MCH-004,FM-03,Corrective,2026-11-03T13:15:00,2026-11-03T17:33:00,4.3,Resolved Rotor Imbalance at Pratapwadi unit; replaced/realigned assembly (Tech A. Kulkarni).,1
+MNT-0026,MCH-007,FM-02,Corrective,2026-11-04T07:15:00,2026-11-04T13:48:00,6.55,Resolved Thermal Overheating at Vijayanagari unit; replaced/realigned assembly (Tech R. Deshmukh).,1
+MNT-0042,MCH-011,FM-05,Corrective,2026-11-27T18:15:00,2026-11-27T22:40:12,4.42,Resolved Shaft Misalignment at Shantivan unit; replaced/realigned assembly (Tech K. Verma).,1
+MNT-0047,MCH-012,FM-05,Corrective,2026-11-27T18:15:00,2026-11-27T23:06:00,4.85,Resolved Shaft Misalignment at Kaveripattam unit; replaced/realigned assembly (Tech P. Nair).,1
+MNT-0022,MCH-006,FM-03,Corrective,2026-11-28T01:15:00,2026-11-28T05:58:48,4.73,Resolved Rotor Imbalance at Ratnapura unit; replaced/realigned assembly (Tech S. Iyer).,1
+MNT-0018,MCH-005,FM-03,Corrective,2026-11-28T10:15:00,2026-11-28T14:27:36,4.21,Resolved Rotor Imbalance at Chandanpur unit; replaced/realigned assembly (Tech V. Joshi).,1
+MNT-0015,MCH-004,FM-07,Corrective,2026-11-28T12:15:00,2026-11-28T17:12:36,4.96,Resolved Seal Degradation at Pratapwadi unit; replaced/realigned assembly (Tech P. Nair).,1
+MNT-0035,MCH-009,FM-02,Corrective,2026-11-28T16:15:00,2026-11-28T22:25:12,6.17,Resolved Thermal Overheating at Meghnagar unit; replaced/realigned assembly (Tech S. Iyer).,1
+MNT-0038,MCH-010,FM-08,Corrective,2026-11-28T17:15:00,2026-11-28T21:07:48,3.88,Resolved Electrical Overload at Kalyangadh unit; replaced/realigned assembly (Tech N. Subramanian).,1
+MNT-0007,MCH-002,FM-01,Corrective,2026-11-29T16:15:00,2026-11-30T00:16:12,8.02,Resolved Bearing Wear at Suryagarh unit; replaced/realigned assembly (Tech R. Deshmukh).,1
+MNT-0003,MCH-001,FM-01,Corrective,2026-11-29T18:15:00,2026-11-30T00:41:24,6.44,Resolved Bearing Wear at Nandapur unit; replaced/realigned assembly (Tech S. Iyer).,1
+MNT-0027,MCH-007,FM-02,Corrective,2026-11-29T18:15:00,2026-11-29T23:39:36,5.41,Resolved Thermal Overheating at Vijayanagari unit; replaced/realigned assembly (Tech A. Kulkarni).,1
+MNT-0010,MCH-003,FM-01,Corrective,2026-11-30T01:15:00,2026-11-30T07:42:00,6.45,Resolved Bearing Wear at Devgarh unit; replaced/realigned assembly (Tech K. Verma).,1
+MNT-0030,MCH-008,FM-04,Corrective,2026-11-30T05:15:00,2026-11-30T10:03:36,4.81,Resolved Cooling Fan Fault at Udaypuram unit; replaced/realigned assembly (Tech M. Chatterjee).,1

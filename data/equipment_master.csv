@@ -1,0 +1,13 @@
+machine_id,machine_name,machine_type,shop_zone,install_date,rated_max_temp_c,rated_max_vib_mms,criticality_tier,is_active
+MCH-001,Nandapur CNC Spindle-01,CNC Spindle,Zone-A Machining,2023-03-14,88.0,5.5,High,1
+MCH-002,Suryagarh CNC Spindle-02,CNC Spindle,Zone-A Machining,2022-07-21,88.0,5.5,High,1
+MCH-003,Devgarh CNC Spindle-03,CNC Spindle,Zone-A Machining,2024-01-10,90.0,5.2,Medium,1
+MCH-004,Pratapwadi Centrifugal Pump-01,Centrifugal Pump,Zone-B Utilities,2021-11-05,85.0,6.0,High,1
+MCH-005,Chandanpur Centrifugal Pump-02,Centrifugal Pump,Zone-B Utilities,2023-06-19,85.0,6.0,Medium,1
+MCH-006,Ratnapura Centrifugal Pump-03,Centrifugal Pump,Zone-B Utilities,2024-04-02,86.0,5.8,Low,1
+MCH-007,Vijayanagari Air Compressor-01,Air Compressor,Zone-B Utilities,2022-02-18,98.0,6.5,High,1
+MCH-008,Udaypuram Air Compressor-02,Air Compressor,Zone-C Assembly,2023-09-12,98.0,6.5,Medium,1
+MCH-009,Meghnagar Air Compressor-03,Air Compressor,Zone-B Utilities,2021-08-29,96.0,6.2,High,1
+MCH-010,Kalyangadh Conveyor Motor-01,Conveyor Motor,Zone-C Assembly,2022-12-03,82.0,5.0,Medium,1
+MCH-011,Shantivan Conveyor Motor-02,Conveyor Motor,Zone-C Assembly,2024-02-22,82.0,5.0,Low,1
+MCH-012,Kaveripattam Conveyor Motor-03,Conveyor Motor,Zone-A Machining,2021-05-16,84.0,5.2,High,1

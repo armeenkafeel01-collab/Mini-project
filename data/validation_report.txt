@@ -1,0 +1,33 @@
+======================================================================
+PREDICTIVE MAINTENANCE SYSTEM — SYNTHETIC DATA VALIDATION REPORT
+Generated: 2026-12-10 13:44:00 | Seed: 42
+======================================================================
+
+1. SQLITE ROW COUNTS
+   - equipment_master        :     12 rows
+   - failure_mode_catalog    :      8 rows
+   - sensor_readings         :  18000 rows
+   - maintenance_logs        :     48 rows
+   - prediction_logs         :    240 rows
+   - vw_equipment_analytics   :  18000 rows (37 columns)
+
+2. FOREIGN KEY & VIEW CHECKS
+   - PRAGMA foreign_key_check : 0 violations (PASS)
+   - Joined view column count : 37 columns (Target 30-40: PASS)
+
+3. PHYSICAL RANGE CHECKS (CLEANED SQLITE FACT TABLE)
+   - Out-of-range temperature : 0 (PASS)
+   - Out-of-range vibration   : 0 (PASS)
+   - Out-of-range load_pct    : 0 (PASS)
+   - Out-of-range rpm         : 0 (PASS)
+
+4. EMBEDDED PATTERN VERIFICATION (HEALTHY vs. PRE-FAILURE 24H)
+   - Healthy     (24h=0): n=17250, avg_temp= 58.13 C, avg_vib= 2.17 mm/s
+   - Pre-Failure (24h=1): n=  750, avg_temp= 66.48 C, avg_vib=4.461 mm/s
+
+5. INTENTIONAL RAW DEFECTS INJECTED (IN data/sensor_readings_raw.csv)
+   - Raw CSV row count        : 18003
+   - Missing cells injected   : 450 (~2.5% of clean rows)
+   - Duplicate rows injected  : 3 exact (machine_id, reading_timestamp) duplicates
+   - Physical outliers        : 6 out-of-bounds values (Temp 188.4/-4.2, Vib 44.8/0.01, Load 127.5, RPM 7450)
+======================================================================
