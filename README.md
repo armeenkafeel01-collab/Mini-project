@@ -3,7 +3,7 @@
 
 > **Author:** Armeen Kafeel (Roll No: `2500320140032`) · **Program:** MCA 2nd Year (Data Analytics), ABES Engineering College  
 > **Mentor:** Dinesh Sereno  
-> **Live App (Streamlit Community Cloud):** `http://localhost:8501/Fleet_Health_Overview
+> **Live App (Streamlit Community Cloud):** `[https://mini-project-vx7wfp22vae699dztbve8v.streamlit.app/](https://mini-project-vx7wfp22vae699dztbve8v.streamlit.app/)
 
 ---
 
