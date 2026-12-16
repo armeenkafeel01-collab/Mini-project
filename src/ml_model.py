@@ -102,6 +102,10 @@ def train_and_save_model(model_path: Optional[Path] = None, update_db: bool = Tr
     feat_df = feat_df.sort_values(["reading_timestamp", "machine_id"]).reset_index(drop=True)
 
     # Strict chronological 80/20 split to avoid time-series leakage
+    feat_df["reading_timestamp"] = pd.to_datetime(
+    feat_df["reading_timestamp"],
+    errors="coerce"
+)
     split_ts = feat_df["reading_timestamp"].quantile(0.80) if hasattr(feat_df["reading_timestamp"], "quantile") else None
     unique_ts = sorted(feat_df["reading_timestamp"].unique())
     cutoff_ts = unique_ts[int(len(unique_ts) * 0.80)]
